@@ -2,7 +2,7 @@
 
 A worker sends a request and crashes before it can record the response. Should the next worker send it again?
 
-In QUAD, I ran into this problem while coordinating AI agents. Retrying immediately can create two copies of the same job. This repository isolates the delivery logic in a small Python package backed by SQLite. It runs locally without an API key or a model.
+I ran into this problem while building [QUAD](https://github.com/alaryum/quad-runtime) to coordinate AI agents. Retrying immediately can create two copies of the same job. This repository isolates the delivery logic in a small Python package backed by SQLite. It runs locally without an API key or a model.
 
 ## Try the failure case
 
