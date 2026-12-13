@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quad-queue"
+version = "0.1.0"
+description = "A SQLite delivery queue for coordinating workers after uncertain sends"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["quad_queue"]
